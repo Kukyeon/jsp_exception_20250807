@@ -8,11 +8,15 @@
 </head>
 <body>
 	<%
-		int a = 10;
-		int b = 0;
+		try{
+			int a = 10;
+			int b = 0;
 		
-		out.println(a/b);
-	
+			out.println(a/b);
+		}catch(Exception e){
+			e.printStackTrace(); // 단독사용만 가능한 에러 내용 메세지
+			out.println("에러내용 : " + e.getMessage()); // = by zero (0나누기 에러)
+		}
 	%>
 </body>
 </html>
